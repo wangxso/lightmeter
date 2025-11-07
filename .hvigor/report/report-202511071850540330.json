@@ -1,0 +1,997 @@
+{
+  "version": "2.0",
+  "ppid": 49932,
+  "events": [
+    {
+      "head": {
+        "id": "d0196af1-dee9-4ac6-b0a8-24d7a85c8d00",
+        "name": "hvigor build process will be closed.",
+        "description": "",
+        "type": "log"
+      },
+      "body": {
+        "pid": 64916,
+        "tid": "Main Thread",
+        "startTime": 1393421369448700
+      },
+      "additional": {
+        "logType": "debug",
+        "children": []
+      }
+    },
+    {
+      "head": {
+        "id": "ff3e1c2d-648a-44b4-993e-ac0152b9c836",
+        "name": "watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.",
+        "description": "",
+        "type": "log"
+      },
+      "body": {
+        "pid": 64916,
+        "tid": "Main Thread",
+        "startTime": 1393421375636900
+      },
+      "additional": {
+        "logType": "debug",
+        "children": []
+      }
+    },
+    {
+      "head": {
+        "id": "d50b5cde-d59b-4f78-b2fd-28795212a2ab",
+        "name": "watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.",
+        "description": "",
+        "type": "log"
+      },
+      "body": {
+        "pid": 64916,
+        "tid": "Main Thread",
+        "startTime": 1393421376366100
+      },
+      "additional": {
+        "logType": "debug",
+        "children": []
+      }
+    },
+    {
+      "head": {
+        "id": "9a396f4e-43e3-4e1a-a168-1bc59f14cc29",
+        "name": "watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.",
+        "description": "",
+        "type": "log"
+      },
+      "body": {
+        "pid": 64916,
+        "tid": "Main Thread",
+        "startTime": 1393434224345300
+      },
+      "additional": {
+        "logType": "debug",
+        "children": []
+      }
+    },
+    {
+      "head": {
+        "id": "d8da3af3-fd61-40e3-9c52-febdc1980ad1",
+        "name": "init",
+        "description": "Initialize and build task graph.",
+        "type": "duration"
+      },
+      "body": {
+        "pid": 64916,
+        "tid": "Main Thread",
+        "startTime": 1393434225488200
+      },
+      "additional": {
+        "children": [
+          "57bfe1ec-2fef-4972-9297-2c59f520372c",
+          "d3b69aab-99ea-47c7-ba7e-a93bd21e2b71",
+          "0c07a2de-b16e-49fe-ad18-ec3654f9a8d1",
+          "cd006b86-8c15-4b6c-af75-56e3440a968c",
+          "4c7e1abd-0a40-4e8b-ba9a-69bf227fb2b9",
+          "59f8afb0-a7fc-473e-acc2-4d4fdda3e122"
+        ],
+        "state": "running",
+        "targetName": "",
+        "moduleName": "",
+        "category": "Init",
+        "taskRunReasons": []
+      },
+      "log": {
+        "_logger": {
+          "category": "DurationEvent",
+          "context": {},
+          "callStackSkipIndex": 0
+        },
+        "_filelogger": {
+          "category": "debug-file",
+          "context": {},
+          "callStackSkipIndex": 0
+        },
+        "anonymizeFileLogger": {
+          "fileLogger": {
+            "category": "debug-file",
+            "context": {},
+            "callStackSkipIndex": 0
+          }
+        }
+      }
+    },
+    {
+      "head": {
+        "id": "57bfe1ec-2fef-4972-9297-2c59f520372c",
+        "name": "create hvigor project model",
+        "description": "Initialize hvigor project model.",
+        "type": "duration"
+      },
+      "body": {
+        "pid": 64916,
+        "tid": "Main Thread",
+        "startTime": 1393434225488500,
+        "endTime": 1393434227420300
+      },
+      "additional": {
+        "children": [],
+        "state": "success",
+        "targetName": "",
+        "moduleName": "",
+        "category": "",
+        "taskRunReasons": [],
+        "parent": "d8da3af3-fd61-40e3-9c52-febdc1980ad1",
+        "logId": "ecff4f0a-f286-4cd7-a0e6-b4364815b787"
+      },
+      "log": {
+        "_logger": {
+          "category": "DurationEvent",
+          "context": {},
+          "callStackSkipIndex": 0
+        },
+        "_filelogger": {
+          "category": "debug-file",
+          "context": {},
+          "callStackSkipIndex": 0
+        },
+        "anonymizeFileLogger": {
+          "fileLogger": {
+            "category": "debug-file",
+            "context": {},
+            "callStackSkipIndex": 0
+          }
+        }
+      }
+    },
+    {
+      "head": {
+        "id": "d3b69aab-99ea-47c7-ba7e-a93bd21e2b71",
+        "name": "configure hvigor plugin",
+        "description": "Configure hvigor plugin.",
+        "type": "duration"
+      },
+      "body": {
+        "pid": 64916,
+        "tid": "Main Thread",
+        "startTime": 1393434227428700
+      },
+      "additional": {
+        "children": [
+          "9f41bc66-f11c-4bd2-9d46-830b02d940b4",
+          "f9c1637c-e957-4713-a606-2e28b9d5c0c6",
+          "3c1b11dc-2898-40ca-92c2-9c86d8e60348",
+          "a779d3f0-28fa-4ed8-bb32-5cdfd4b8ea0e",
+          "774e6483-593c-4f1b-9466-8fb9dad32617",
+          "978bc678-2422-4fbf-b8bf-4085786ec171",
+          "1c992c7e-1201-4675-90be-9e6f2d58d059",
+          "aea9c9de-bd8b-45f9-afd8-864e8da3b0c6"
+        ],
+        "state": "running",
+        "targetName": "",
+        "moduleName": "",
+        "category": "",
+        "taskRunReasons": [],
+        "parent": "d8da3af3-fd61-40e3-9c52-febdc1980ad1"
+      },
+      "log": {
+        "_logger": {
+          "category": "DurationEvent",
+          "context": {},
+          "callStackSkipIndex": 0
+        },
+        "_filelogger": {
+          "category": "debug-file",
+          "context": {},
+          "callStackSkipIndex": 0
+        },
+        "anonymizeFileLogger": {
+          "fileLogger": {
+            "category": "debug-file",
+            "context": {},
+            "callStackSkipIndex": 0
+          }
+        }
+      }
+    },
+    {
+      "head": {
+        "id": "4c7e1abd-0a40-4e8b-ba9a-69bf227fb2b9",
+        "name": "\"configEvaluated\" hook function",
+        "description": "",
+        "type": "duration"
+      },
+      "body": {
+        "pid": 64916,
+        "tid": "Main Thread",
+        "startTime": 1393434226124700,
+        "endTime": 1393434226142300
+      },
+      "additional": {
+        "children": [],
+        "state": "success",
+        "targetName": "",
+        "moduleName": "",
+        "category": "",
+        "taskRunReasons": [],
+        "parent": "d8da3af3-fd61-40e3-9c52-febdc1980ad1",
+        "logId": "0cf40e08-599b-4043-91dc-cc7d2e10f1bf"
+      },
+      "log": {
+        "_logger": {
+          "category": "DurationEvent",
+          "context": {},
+          "callStackSkipIndex": 0
+        },
+        "_filelogger": {
+          "category": "debug-file",
+          "context": {},
+          "callStackSkipIndex": 0
+        },
+        "anonymizeFileLogger": {
+          "fileLogger": {
+            "category": "debug-file",
+            "context": {},
+            "callStackSkipIndex": 0
+          }
+        }
+      }
+    },
+    {
+      "head": {
+        "id": "0cf40e08-599b-4043-91dc-cc7d2e10f1bf",
+        "name": "\"configEvaluated\" hook function",
+        "description": "",
+        "type": "log"
+      },
+      "body": {
+        "pid": 64916,
+        "tid": "Main Thread",
+        "startTime": 1393434226124700,
+        "endTime": 1393434226142300
+      },
+      "additional": {
+        "logType": "info",
+        "children": [],
+        "durationId": "4c7e1abd-0a40-4e8b-ba9a-69bf227fb2b9"
+      }
+    },
+    {
+      "head": {
+        "id": "59f8afb0-a7fc-473e-acc2-4d4fdda3e122",
+        "name": "\"nodesInitialized\" hook function",
+        "description": "",
+        "type": "duration"
+      },
+      "body": {
+        "pid": 64916,
+        "tid": "Main Thread",
+        "startTime": 1393434226524300,
+        "endTime": 1393434226604000
+      },
+      "additional": {
+        "children": [],
+        "state": "success",
+        "targetName": "",
+        "moduleName": "",
+        "category": "",
+        "taskRunReasons": [],
+        "parent": "d8da3af3-fd61-40e3-9c52-febdc1980ad1",
+        "logId": "ff4d3289-d947-4f71-8a80-f93daee7ff17"
+      },
+      "log": {
+        "_logger": {
+          "category": "DurationEvent",
+          "context": {},
+          "callStackSkipIndex": 0
+        },
+        "_filelogger": {
+          "category": "debug-file",
+          "context": {},
+          "callStackSkipIndex": 0
+        },
+        "anonymizeFileLogger": {
+          "fileLogger": {
+            "category": "debug-file",
+            "context": {},
+            "callStackSkipIndex": 0
+          }
+        }
+      }
+    },
+    {
+      "head": {
+        "id": "ff4d3289-d947-4f71-8a80-f93daee7ff17",
+        "name": "\"nodesInitialized\" hook function",
+        "description": "",
+        "type": "log"
+      },
+      "body": {
+        "pid": 64916,
+        "tid": "Main Thread",
+        "startTime": 1393434226524300,
+        "endTime": 1393434226604000
+      },
+      "additional": {
+        "logType": "info",
+        "children": [],
+        "durationId": "59f8afb0-a7fc-473e-acc2-4d4fdda3e122"
+      }
+    },
+    {
+      "head": {
+        "id": "eec1bf23-46df-4d88-a45e-43b3d171180b",
+        "name": "Hvigor init with startParameters:{\n  hvigorfileTypeCheck: false,\n  parallelExecution: false,\n  incrementalExecution: true,\n  printStackTrace: false,\n  daemon: true,\n  analyze: 0,\n  logLevel: Level { level: 10000, levelStr: 'DEBUG', colour: 'cyan' },\n  optimizationStrategy: 'memory',\n  hotCompile: undefined,\n  hotReloadBuild: undefined\n}",
+        "description": "",
+        "type": "log"
+      },
+      "body": {
+        "pid": 64916,
+        "tid": "Main Thread",
+        "startTime": 1393434226633900
+      },
+      "additional": {
+        "logType": "debug",
+        "children": []
+      }
+    },
+    {
+      "head": {
+        "id": "3874d18d-c929-4217-944e-fb6cd172fc70",
+        "name": "Since current hvigor version 6.20.0 differs from last hvigor version \n      undefined, delete file-cache.json and task-cache.json.",
+        "description": "",
+        "type": "log"
+      },
+      "body": {
+        "pid": 64916,
+        "tid": "Main Thread",
+        "startTime": 1393434226821800
+      },
+      "additional": {
+        "logType": "debug",
+        "children": []
+      }
+    },
+    {
+      "head": {
+        "id": "07a06d4c-ee00-4e1f-a5f4-9e36ead52bab",
+        "name": "Cache service initialization finished in 1 ms ",
+        "description": "",
+        "type": "log"
+      },
+      "body": {
+        "pid": 64916,
+        "tid": "Main Thread",
+        "startTime": 1393434227330800
+      },
+      "additional": {
+        "logType": "debug",
+        "children": []
+      }
+    },
+    {
+      "head": {
+        "id": "ecff4f0a-f286-4cd7-a0e6-b4364815b787",
+        "name": "create hvigor project model",
+        "description": "",
+        "type": "log"
+      },
+      "body": {
+        "pid": 64916,
+        "tid": "Main Thread",
+        "startTime": 1393434225488500,
+        "endTime": 1393434227420300
+      },
+      "additional": {
+        "logType": "info",
+        "children": [],
+        "durationId": "57bfe1ec-2fef-4972-9297-2c59f520372c"
+      }
+    },
+    {
+      "head": {
+        "id": "9f41bc66-f11c-4bd2-9d46-830b02d940b4",
+        "name": "init configuration",
+        "description": "Initialize configuration.",
+        "type": "duration"
+      },
+      "body": {
+        "pid": 64916,
+        "tid": "Main Thread",
+        "startTime": 1393434227448200,
+        "endTime": 1393434227453200
+      },
+      "additional": {
+        "children": [],
+        "state": "success",
+        "targetName": "",
+        "moduleName": "",
+        "category": "",
+        "taskRunReasons": [],
+        "parent": "d3b69aab-99ea-47c7-ba7e-a93bd21e2b71",
+        "logId": "22ba1ef9-9137-4ad1-ae6e-9b0b3ae3e719"
+      },
+      "log": {
+        "_logger": {
+          "category": "DurationEvent",
+          "context": {},
+          "callStackSkipIndex": 0
+        },
+        "_filelogger": {
+          "category": "debug-file",
+          "context": {},
+          "callStackSkipIndex": 0
+        },
+        "anonymizeFileLogger": {
+          "fileLogger": {
+            "category": "debug-file",
+            "context": {},
+            "callStackSkipIndex": 0
+          }
+        }
+      }
+    },
+    {
+      "head": {
+        "id": "f9c1637c-e957-4713-a606-2e28b9d5c0c6",
+        "name": "configure project task",
+        "description": "Configure project task.",
+        "type": "duration"
+      },
+      "body": {
+        "pid": 64916,
+        "tid": "Main Thread",
+        "startTime": 1393434227456300,
+        "endTime": 1393434227626700
+      },
+      "additional": {
+        "children": [],
+        "state": "success",
+        "targetName": "",
+        "moduleName": "",
+        "category": "",
+        "taskRunReasons": [],
+        "parent": "d3b69aab-99ea-47c7-ba7e-a93bd21e2b71",
+        "logId": "6dd345c8-1235-40fb-9248-ee5098fcd993"
+      },
+      "log": {
+        "_logger": {
+          "category": "DurationEvent",
+          "context": {},
+          "callStackSkipIndex": 0
+        },
+        "_filelogger": {
+          "category": "debug-file",
+          "context": {},
+          "callStackSkipIndex": 0
+        },
+        "anonymizeFileLogger": {
+          "fileLogger": {
+            "category": "debug-file",
+            "context": {},
+            "callStackSkipIndex": 0
+          }
+        }
+      }
+    },
+    {
+      "head": {
+        "id": "3c1b11dc-2898-40ca-92c2-9c86d8e60348",
+        "name": "eval project",
+        "description": "Evaluate project.",
+        "type": "duration"
+      },
+      "body": {
+        "pid": 64916,
+        "tid": "Main Thread",
+        "startTime": 1393434227631600
+      },
+      "additional": {
+        "children": [
+          "29bb3a29-b430-48e0-a81a-72f9122b7fc8",
+          "6c0ea01d-417f-4582-9a60-3d32baaff00d"
+        ],
+        "state": "running",
+        "targetName": "",
+        "moduleName": "",
+        "category": "",
+        "taskRunReasons": [],
+        "parent": "d3b69aab-99ea-47c7-ba7e-a93bd21e2b71"
+      },
+      "log": {
+        "_logger": {
+          "category": "DurationEvent",
+          "context": {},
+          "callStackSkipIndex": 0
+        },
+        "_filelogger": {
+          "category": "debug-file",
+          "context": {},
+          "callStackSkipIndex": 0
+        },
+        "anonymizeFileLogger": {
+          "fileLogger": {
+            "category": "debug-file",
+            "context": {},
+            "callStackSkipIndex": 0
+          }
+        }
+      }
+    },
+    {
+      "head": {
+        "id": "22ba1ef9-9137-4ad1-ae6e-9b0b3ae3e719",
+        "name": "init configuration",
+        "description": "",
+        "type": "log"
+      },
+      "body": {
+        "pid": 64916,
+        "tid": "Main Thread",
+        "startTime": 1393434227448200,
+        "endTime": 1393434227453200
+      },
+      "additional": {
+        "logType": "info",
+        "children": [],
+        "durationId": "9f41bc66-f11c-4bd2-9d46-830b02d940b4"
+      }
+    },
+    {
+      "head": {
+        "id": "6dd345c8-1235-40fb-9248-ee5098fcd993",
+        "name": "configure project task",
+        "description": "",
+        "type": "log"
+      },
+      "body": {
+        "pid": 64916,
+        "tid": "Main Thread",
+        "startTime": 1393434227456300,
+        "endTime": 1393434227626700
+      },
+      "additional": {
+        "logType": "info",
+        "children": [],
+        "durationId": "f9c1637c-e957-4713-a606-2e28b9d5c0c6"
+      }
+    },
+    {
+      "head": {
+        "id": "29bb3a29-b430-48e0-a81a-72f9122b7fc8",
+        "name": "\"beforeNodeEvaluate\" hook function",
+        "description": "",
+        "type": "duration"
+      },
+      "body": {
+        "pid": 64916,
+        "tid": "Main Thread",
+        "startTime": 1393434227647000,
+        "endTime": 1393434227654000
+      },
+      "additional": {
+        "children": [],
+        "state": "success",
+        "targetName": "",
+        "moduleName": "",
+        "category": "",
+        "taskRunReasons": [],
+        "parent": "3c1b11dc-2898-40ca-92c2-9c86d8e60348",
+        "logId": "6d9ebe15-1aab-4e55-a1d5-975fd4a11da8"
+      },
+      "log": {
+        "_logger": {
+          "category": "DurationEvent",
+          "context": {},
+          "callStackSkipIndex": 0
+        },
+        "_filelogger": {
+          "category": "debug-file",
+          "context": {},
+          "callStackSkipIndex": 0
+        },
+        "anonymizeFileLogger": {
+          "fileLogger": {
+            "category": "debug-file",
+            "context": {},
+            "callStackSkipIndex": 0
+          }
+        }
+      }
+    },
+    {
+      "head": {
+        "id": "6d9ebe15-1aab-4e55-a1d5-975fd4a11da8",
+        "name": "\"beforeNodeEvaluate\" hook function",
+        "description": "",
+        "type": "log"
+      },
+      "body": {
+        "pid": 64916,
+        "tid": "Main Thread",
+        "startTime": 1393434227647000,
+        "endTime": 1393434227654000
+      },
+      "additional": {
+        "logType": "info",
+        "children": [],
+        "durationId": "29bb3a29-b430-48e0-a81a-72f9122b7fc8"
+      }
+    },
+    {
+      "head": {
+        "id": "6c0ea01d-417f-4582-9a60-3d32baaff00d",
+        "name": "eval hvigorfile",
+        "description": "Evaluate hvigorfile.",
+        "type": "duration"
+      },
+      "body": {
+        "pid": 64916,
+        "tid": "Main Thread",
+        "startTime": 1393434227743400
+      },
+      "additional": {
+        "children": [
+          "46cad4a8-a150-448d-b027-8b23f80e526b",
+          "1ce90517-c4ba-4cbd-a160-c11ff2484c09"
+        ],
+        "state": "running",
+        "targetName": "",
+        "moduleName": "",
+        "category": "",
+        "taskRunReasons": [],
+        "parent": "3c1b11dc-2898-40ca-92c2-9c86d8e60348"
+      },
+      "log": {
+        "_logger": {
+          "category": "DurationEvent",
+          "context": {},
+          "callStackSkipIndex": 0
+        },
+        "_filelogger": {
+          "category": "debug-file",
+          "context": {},
+          "callStackSkipIndex": 0
+        },
+        "anonymizeFileLogger": {
+          "fileLogger": {
+            "category": "debug-file",
+            "context": {},
+            "callStackSkipIndex": 0
+          }
+        }
+      }
+    },
+    {
+      "head": {
+        "id": "46cad4a8-a150-448d-b027-8b23f80e526b",
+        "name": "require hvigorfile",
+        "description": "Require hvigorfile.",
+        "type": "duration"
+      },
+      "body": {
+        "pid": 64916,
+        "tid": "Main Thread",
+        "startTime": 1393434227743700,
+        "endTime": 1393434230513200
+      },
+      "additional": {
+        "children": [],
+        "state": "success",
+        "targetName": "",
+        "moduleName": "",
+        "category": "",
+        "taskRunReasons": [],
+        "parent": "6c0ea01d-417f-4582-9a60-3d32baaff00d",
+        "logId": "151fe7c3-040e-468e-b69f-3c3049df442a"
+      },
+      "log": {
+        "_logger": {
+          "category": "DurationEvent",
+          "context": {},
+          "callStackSkipIndex": 0
+        },
+        "_filelogger": {
+          "category": "debug-file",
+          "context": {},
+          "callStackSkipIndex": 0
+        },
+        "anonymizeFileLogger": {
+          "fileLogger": {
+            "category": "debug-file",
+            "context": {},
+            "callStackSkipIndex": 0
+          }
+        }
+      }
+    },
+    {
+      "head": {
+        "id": "1ce90517-c4ba-4cbd-a160-c11ff2484c09",
+        "name": "bind plugins",
+        "description": "Bind plugins.",
+        "type": "duration"
+      },
+      "body": {
+        "pid": 64916,
+        "tid": "Main Thread",
+        "startTime": 1393434230521700
+      },
+      "additional": {
+        "children": [],
+        "state": "running",
+        "targetName": "",
+        "moduleName": "",
+        "category": "",
+        "taskRunReasons": [],
+        "parent": "6c0ea01d-417f-4582-9a60-3d32baaff00d"
+      },
+      "log": {
+        "_logger": {
+          "category": "DurationEvent",
+          "context": {},
+          "callStackSkipIndex": 0
+        },
+        "_filelogger": {
+          "category": "debug-file",
+          "context": {},
+          "callStackSkipIndex": 0
+        },
+        "anonymizeFileLogger": {
+          "fileLogger": {
+            "category": "debug-file",
+            "context": {},
+            "callStackSkipIndex": 0
+          }
+        }
+      }
+    },
+    {
+      "head": {
+        "id": "8da60d7f-cb53-42a8-a2ac-b868f25e9209",
+        "name": "hvigorfile, resolving C:\\Users\\wangx\\lightmeter\\hvigorfile.ts",
+        "description": "",
+        "type": "log"
+      },
+      "body": {
+        "pid": 64916,
+        "tid": "Main Thread",
+        "startTime": 1393434227745600
+      },
+      "additional": {
+        "logType": "debug",
+        "children": []
+      }
+    },
+    {
+      "head": {
+        "id": "98087439-cfa0-4c5e-8376-8668751a5a29",
+        "name": "hvigorfile, require result:  { default: { system: [Function: appTasks], plugins: [] } }",
+        "description": "",
+        "type": "log"
+      },
+      "body": {
+        "pid": 64916,
+        "tid": "Main Thread",
+        "startTime": 1393434230412000
+      },
+      "additional": {
+        "logType": "debug",
+        "children": []
+      }
+    },
+    {
+      "head": {
+        "id": "151fe7c3-040e-468e-b69f-3c3049df442a",
+        "name": "require hvigorfile",
+        "description": "",
+        "type": "log"
+      },
+      "body": {
+        "pid": 64916,
+        "tid": "Main Thread",
+        "startTime": 1393434227743700,
+        "endTime": 1393434230513200
+      },
+      "additional": {
+        "logType": "info",
+        "children": [],
+        "durationId": "46cad4a8-a150-448d-b027-8b23f80e526b"
+      }
+    },
+    {
+      "head": {
+        "id": "421be043-bc51-4230-b97d-4cd991365d05",
+        "name": "hvigorfile, binding system plugins [Function: appTasks]",
+        "description": "",
+        "type": "log"
+      },
+      "body": {
+        "pid": 64916,
+        "tid": "Main Thread",
+        "startTime": 1393434230530100
+      },
+      "additional": {
+        "logType": "debug",
+        "children": []
+      }
+    },
+    {
+      "head": {
+        "id": "5fd6f759-e473-4f13-a2d5-c1c9b1d65879",
+        "name": "hvigor build process will be closed with an error.",
+        "description": "",
+        "type": "log"
+      },
+      "body": {
+        "pid": 64916,
+        "tid": "Main Thread",
+        "startTime": 1393434233053600
+      },
+      "additional": {
+        "logType": "debug",
+        "children": []
+      }
+    },
+    {
+      "head": {
+        "id": "ce8c1c1e-b0dc-4033-bfb5-7ed2353aa3c8",
+        "name": "\u001b[31m00303024 Configuration Error\r\nError Message: The project structure and configuration need to be upgraded before use.\r\n\r\n* Try the following:\r\n  > Use the migration tool to update the project structure and configuration with Deveco Studio, or refer to the guide to manually update the project structure and configuration.\r\n\u001b[39m\r\n\r\n\u001b[31m* Try:\r\n> Run with --stacktrace option to get the stack trace.\r\n",
+        "description": "",
+        "type": "log"
+      },
+      "body": {
+        "pid": 64916,
+        "tid": "Main Thread",
+        "startTime": 1393434233149000
+      },
+      "additional": {
+        "logType": "error",
+        "children": []
+      }
+    },
+    {
+      "head": {
+        "id": "774c99c4-ea34-4a3b-b1e4-073f6b85dd5a",
+        "name": "ERROR: stacktrace = AdaptorError: \u001b[31m00303024 Configuration Error\r\nError Message: The project structure and configuration need to be upgraded before use.\r\n\r\n* Try the following:\r\n  > Use the migration tool to update the project structure and configuration with Deveco Studio, or refer to the guide to manually update the project structure and configuration.\r\n\u001b[39m\n    at OhosLogger.printErrorExit (D:\\Program Files\\Huawei\\DevEco Studio\\tools\\hvigor\\hvigor\\src\\base\\log\\hvigor-log.js:1:5069)\n    at ValidateUtil.modelVersionCheck (D:\\Program Files\\Huawei\\DevEco Studio\\tools\\hvigor\\hvigor-ohos-plugin\\src\\utils\\validate\\validate-util.js:1:3735)\n    at ProjectModelImpl.projectStatusCheck (D:\\Program Files\\Huawei\\DevEco Studio\\tools\\hvigor\\hvigor-ohos-plugin\\src\\model\\project\\core-project-model-impl.js:1:5720)\n    at new CoreProjectModelImpl (D:\\Program Files\\Huawei\\DevEco Studio\\tools\\hvigor\\hvigor-ohos-plugin\\src\\model\\project\\core-project-model-impl.js:1:2978)\n    at new ProjectModelImpl (D:\\Program Files\\Huawei\\DevEco Studio\\tools\\hvigor\\hvigor-ohos-plugin\\src\\model\\project\\project-model-impl.js:1:596)\n    at new AppPlugin (D:\\Program Files\\Huawei\\DevEco Studio\\tools\\hvigor\\hvigor-ohos-plugin\\src\\plugin\\app-plugin.js:1:514)\n    at PluginFactory.getAppPlugin (D:\\Program Files\\Huawei\\DevEco Studio\\tools\\hvigor\\hvigor-ohos-plugin\\src\\plugin\\factory\\plugin-factory.js:1:2321)\n    at appTasks (D:\\Program Files\\Huawei\\DevEco Studio\\tools\\hvigor\\hvigor-ohos-plugin\\index.js:1:593)\n    at bindSystemPlugins (D:\\Program Files\\Huawei\\DevEco Studio\\tools\\hvigor\\hvigor\\src\\base\\internal\\lifecycle\\configuration.js:1:6210)\n    at evaluateNodeVigorFile (D:\\Program Files\\Huawei\\DevEco Studio\\tools\\hvigor\\hvigor\\src\\base\\internal\\lifecycle\\configuration.js:1:9087)",
+        "description": "",
+        "type": "log"
+      },
+      "body": {
+        "pid": 64916,
+        "tid": "Main Thread",
+        "startTime": 1393434233228500
+      },
+      "additional": {
+        "logType": "debug",
+        "children": []
+      }
+    },
+    {
+      "head": {
+        "id": "39f62534-82b3-4a4c-8c9b-e85ff4fa5c23",
+        "name": "\"buildFinished\" hook function",
+        "description": "",
+        "type": "duration"
+      },
+      "body": {
+        "pid": 64916,
+        "tid": "Main Thread",
+        "startTime": 1393434245602400,
+        "endTime": 1393434245624300
+      },
+      "additional": {
+        "children": [],
+        "state": "success",
+        "targetName": "",
+        "moduleName": "",
+        "category": "",
+        "taskRunReasons": [],
+        "parent": "26d71e6e-5465-4384-a432-425007a600c4",
+        "logId": "74601502-6603-47fd-84d9-a6848c9b67c6"
+      },
+      "log": {
+        "_logger": {
+          "category": "DurationEvent",
+          "context": {},
+          "callStackSkipIndex": 0
+        },
+        "_filelogger": {
+          "category": "debug-file",
+          "context": {},
+          "callStackSkipIndex": 0
+        },
+        "anonymizeFileLogger": {
+          "fileLogger": {
+            "category": "debug-file",
+            "context": {},
+            "callStackSkipIndex": 0
+          }
+        }
+      }
+    },
+    {
+      "head": {
+        "id": "74601502-6603-47fd-84d9-a6848c9b67c6",
+        "name": "\"buildFinished\" hook function",
+        "description": "",
+        "type": "log"
+      },
+      "body": {
+        "pid": 64916,
+        "tid": "Main Thread",
+        "startTime": 1393434245602400,
+        "endTime": 1393434245624300
+      },
+      "additional": {
+        "logType": "info",
+        "children": [],
+        "durationId": "39f62534-82b3-4a4c-8c9b-e85ff4fa5c23"
+      }
+    },
+    {
+      "head": {
+        "id": "78eb9a0f-b0e3-45da-baae-87f8c20705a4",
+        "name": "tasks",
+        "description": "",
+        "type": "mark"
+      },
+      "body": {
+        "pid": 64916,
+        "tid": "Main Thread",
+        "startTime": 1393434225359400,
+        "endTime": 1393434245746500
+      },
+      "additional": {
+        "time": {
+          "year": 2025,
+          "month": 11,
+          "day": 7,
+          "hour": 18,
+          "minute": 50,
+          "second": 54
+        },
+        "completeCommand": "{\"prop\":[],\"debug\":true,\"_\":[\"tasks\"]};tasks",
+        "hvigorVersion": "6.20.0",
+        "markType": "history",
+        "nodeVersion": "v18.20.1",
+        "category": "build",
+        "state": "failed"
+      }
+    },
+    {
+      "head": {
+        "id": "350190e3-2e76-4652-b3a1-c72cfff6a942",
+        "name": "BUILD FAILED in 21 ms ",
+        "description": "",
+        "type": "log"
+      },
+      "body": {
+        "pid": 64916,
+        "tid": "Main Thread",
+        "startTime": 1393434245767600
+      },
+      "additional": {
+        "logType": "error",
+        "children": []
+      }
+    }
+  ],
+  "workLog": []
+}

@@ -1,0 +1,922 @@
+[2025-11-07T18:48:56.296] [DEBUG] debug-file - env: nodejsVersion=v18.20.1
+[2025-11-07T18:48:56.338] [DEBUG] debug-file - begin to create new key files
+[2025-11-07T18:48:56.297] [DEBUG] debug-file - env: hvigor-config.json5 content = {
+  hvigorVersion: '4.0.2',
+  dependencies: {},
+  execution: {
+    maxWorkerCount: 1,
+    daemon: true,
+    incremental: true,
+    cache: false,
+    parallel: false
+  },
+  logging: { level: 'info' },
+  debugging: { stacktrace: false },
+  nodeOptions: { maxOldSpaceSize: 4096 }
+}
+[2025-11-07T18:48:56.370] [DEBUG] debug-file - env: daemon=true
+[2025-11-07T18:48:56.923] [DEBUG] debug-file - java daemon started at port 45050 pid 10580
+[2025-11-07T18:48:56.958] [DEBUG] debug-file - session manager: set active socket. socketId=m0l62YC9dK3Dj8JYAAAB
+[2025-11-07T18:48:57.482] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2025-11-07T18:48:57.487] [DEBUG] debug-file - Hvigor init with startParameters:{
+  hvigorfileTypeCheck: false,
+  parallelExecution: false,
+  incrementalExecution: true,
+  printStackTrace: false,
+  daemon: true,
+  analyze: 0,
+  logLevel: Level { level: 20000, levelStr: 'INFO', colour: 'green' },
+  optimizationStrategy: 'memory',
+  hotCompile: undefined,
+  hotReloadBuild: undefined
+}
+[2025-11-07T18:48:57.488] [DEBUG] debug-file - Since current hvigor version 6.20.0 differs from last hvigor version 
+      undefined, delete file-cache.json and task-cache.json.
+[2025-11-07T18:48:57.488] [DEBUG] debug-file - Cache service initialization finished in 1 ms 
+[2025-11-07T18:48:57.491] [DEBUG] debug-file - hvigor build process will be closed with an error.
+[2025-11-07T18:48:57.491] [ERROR] debug-file - [31m00303148 Configuration Error
+Error Message: Hvigorfile not found. At file: C:\Users\wangx\lightmeter\hvigorfile.ts
+
+* Try the following:
+  > Ensure that both the project and the module contain a hvigorfile.ts.
+[39m
+
+[31m* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+
+[2025-11-07T18:48:57.491] [DEBUG] debug-file - ERROR: stacktrace = AdaptorError: [31m00303148 Configuration Error
+Error Message: Hvigorfile not found. At file: C:\Users\wangx\lightmeter\hvigorfile.ts
+
+* Try the following:
+  > Ensure that both the project and the module contain a hvigorfile.ts.
+[39m
+    at HvigorLogger.printErrorExit (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\log\hvigor-log.js:1:5069)
+    at findRealHvigorFilePath (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\util\file-util.js:1:1467)
+    at evalProject (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\internal\lifecycle\configuration.js:1:3607)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async configuration (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\internal\lifecycle\configuration.js:1:2288)
+    at async start (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\boot\index.js:1:2593)
+    at async boot (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\boot\index.js:1:1812)
+    at async Worker.<anonymous> (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\daemon\cluster\worker-process-lifecycle.js:1:3487)
+[2025-11-07T18:48:57.491] [ERROR] debug-file - AdaptorError: [31m00303148 Configuration Error
+Error Message: Hvigorfile not found. At file: C:\Users\wangx\lightmeter\hvigorfile.ts
+
+* Try the following:
+  > Ensure that both the project and the module contain a hvigorfile.ts.
+[39m
+    at HvigorLogger.printErrorExit (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\log\hvigor-log.js:1:5069)
+    at findRealHvigorFilePath (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\util\file-util.js:1:1467)
+    at evalProject (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\internal\lifecycle\configuration.js:1:3607)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async configuration (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\internal\lifecycle\configuration.js:1:2288)
+    at async start (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\boot\index.js:1:2593)
+    at async boot (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\boot\index.js:1:1812)
+    at async Worker.<anonymous> (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\daemon\cluster\worker-process-lifecycle.js:1:3487)
+[2025-11-07T18:48:57.507] [ERROR] debug-file - BUILD FAILED in 22 ms 
+[2025-11-07T18:48:57.525] [DEBUG] debug-file - Since there is no instance or instance is terminated, create a new worker pool.
+[2025-11-07T18:48:57.525] [DEBUG] debug-file - Worker pool is initialized with config:  {
+  minPoolNum: 2,
+  maxPoolNum: undefined,
+  maxCoreSize: undefined,
+  cacheCapacity: undefined,
+  cacheTtl: undefined
+}
+[2025-11-07T18:48:57.526] [DEBUG] debug-file - Create  resident worker with id: 0.
+[2025-11-07T18:48:57.528] [DEBUG] debug-file - session manager: send message to worker process.
+[2025-11-07T18:48:57.528] [DEBUG] debug-file - session manager: send message to worker process.
+[2025-11-07T18:48:57.527] [DEBUG] debug-file - Create  resident worker with id: 1.
+[2025-11-07T18:48:57.529] [DEBUG] debug-file - Cleanup worker 0.
+[2025-11-07T18:48:57.529] [DEBUG] debug-file - Worker 0 has been cleaned up.
+[2025-11-07T18:48:57.529] [DEBUG] debug-file - Current idle worker size: 1.
+[2025-11-07T18:48:57.529] [DEBUG] debug-file - Current resident worker size: 2.
+[2025-11-07T18:48:57.529] [DEBUG] debug-file - Cleanup worker 1.
+[2025-11-07T18:48:57.529] [DEBUG] debug-file - Worker 1 has been cleaned up.
+[2025-11-07T18:48:57.529] [DEBUG] debug-file - Current idle worker size: 0.
+[2025-11-07T18:48:57.529] [DEBUG] debug-file - Current resident worker size: 2.
+[2025-11-07T18:48:58.959] [DEBUG] debug-file - hvigor build process will be closed.
+[2025-11-07T18:48:58.960] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2025-11-07T18:48:58.960] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2025-11-07T18:48:58.961] [DEBUG] debug-file - worker[1] exits with exit code 0.
+[2025-11-07T18:48:58.961] [DEBUG] debug-file - worker[0] exits with exit code 0.
+[2025-11-07T18:49:18.205] [DEBUG] debug-file - env: nodejsVersion=v18.20.1
+[2025-11-07T18:49:18.252] [DEBUG] debug-file - env: daemon=true
+[2025-11-07T18:49:18.206] [DEBUG] debug-file - env: hvigor-config.json5 content = {
+  hvigorVersion: '4.0.2',
+  dependencies: {},
+  execution: {
+    maxWorkerCount: 1,
+    daemon: true,
+    incremental: true,
+    cache: false,
+    parallel: false
+  },
+  logging: { level: 'info' },
+  debugging: { stacktrace: false },
+  nodeOptions: { maxOldSpaceSize: 4096 }
+}
+[2025-11-07T18:49:18.652] [DEBUG] debug-file - session manager: set active socket. socketId=agUknVtLDS2_6JOhAAAD
+[2025-11-07T18:49:18.656] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2025-11-07T18:49:18.660] [DEBUG] debug-file - Hvigor init with startParameters:{
+  hvigorfileTypeCheck: false,
+  parallelExecution: false,
+  incrementalExecution: true,
+  printStackTrace: false,
+  daemon: true,
+  analyze: 0,
+  logLevel: Level { level: 20000, levelStr: 'INFO', colour: 'green' },
+  optimizationStrategy: 'memory',
+  hotCompile: undefined,
+  hotReloadBuild: undefined
+}
+[2025-11-07T18:49:18.660] [DEBUG] debug-file - Since current hvigor version 6.20.0 differs from last hvigor version 
+      undefined, delete file-cache.json and task-cache.json.
+[2025-11-07T18:49:18.661] [DEBUG] debug-file - Cache service initialization finished in 1 ms 
+[2025-11-07T18:49:18.662] [DEBUG] debug-file - hvigorfile, resolving C:\Users\wangx\lightmeter\hvigorfile.ts
+[2025-11-07T18:49:18.667] [DEBUG] debug-file - hvigorfile, require result:  { default: { plugins: [] } }
+[2025-11-07T18:49:18.667] [DEBUG] debug-file - hvigorfile, binding system plugins null
+[2025-11-07T18:49:18.788] [DEBUG] debug-file - hvigor build process will be closed with an error.
+[2025-11-07T18:49:18.788] [ERROR] debug-file - [31m00303024 Configuration Error
+Error Message: The project structure and configuration need to be upgraded before use.
+
+* Try the following:
+  > Use the migration tool to update the project structure and configuration with Deveco Studio, or refer to the guide to manually update the project structure and configuration.
+[39m
+
+[31m* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+
+[2025-11-07T18:49:18.788] [DEBUG] debug-file - ERROR: stacktrace = AdaptorError: [31m00303024 Configuration Error
+Error Message: The project structure and configuration need to be upgraded before use.
+
+* Try the following:
+  > Use the migration tool to update the project structure and configuration with Deveco Studio, or refer to the guide to manually update the project structure and configuration.
+[39m
+    at OhosLogger.printErrorExit (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\log\hvigor-log.js:1:5069)
+    at ValidateUtil.modelVersionCheck (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\utils\validate\validate-util.js:1:3735)
+    at ProjectModelImpl.projectStatusCheck (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\model\project\core-project-model-impl.js:1:5720)
+    at new CoreProjectModelImpl (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\model\project\core-project-model-impl.js:1:2978)
+    at new ProjectModelImpl (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\model\project\project-model-impl.js:1:596)
+    at new AppPlugin (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\plugin\app-plugin.js:1:514)
+    at PluginFactory.getAppPlugin (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\plugin\factory\plugin-factory.js:1:2321)
+    at appTasks (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\index.js:1:593)
+    at bindSystemPlugins (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\internal\lifecycle\configuration.js:1:6210)
+    at evaluateNodeVigorFile (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\internal\lifecycle\configuration.js:1:9087)
+[2025-11-07T18:49:18.789] [ERROR] debug-file - AdaptorError: [31m00303024 Configuration Error
+Error Message: The project structure and configuration need to be upgraded before use.
+
+* Try the following:
+  > Use the migration tool to update the project structure and configuration with Deveco Studio, or refer to the guide to manually update the project structure and configuration.
+[39m
+    at OhosLogger.printErrorExit (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\log\hvigor-log.js:1:5069)
+    at ValidateUtil.modelVersionCheck (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\utils\validate\validate-util.js:1:3735)
+    at ProjectModelImpl.projectStatusCheck (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\model\project\core-project-model-impl.js:1:5720)
+    at new CoreProjectModelImpl (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\model\project\core-project-model-impl.js:1:2978)
+    at new ProjectModelImpl (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\model\project\project-model-impl.js:1:596)
+    at new AppPlugin (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\plugin\app-plugin.js:1:514)
+    at PluginFactory.getAppPlugin (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\plugin\factory\plugin-factory.js:1:2321)
+    at appTasks (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\index.js:1:593)
+    at bindSystemPlugins (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\internal\lifecycle\configuration.js:1:6210)
+    at evaluateNodeVigorFile (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\internal\lifecycle\configuration.js:1:9087)
+[2025-11-07T18:49:18.800] [ERROR] debug-file - BUILD FAILED in 143 ms 
+[2025-11-07T18:49:18.816] [DEBUG] debug-file - There's no busy workers and idle workers need cleanup.
+[2025-11-07T18:49:18.816] [DEBUG] debug-file - hvigor build process will be closed.
+[2025-11-07T18:49:18.821] [DEBUG] debug-file - session manager: send message to worker process.
+[2025-11-07T18:49:18.822] [DEBUG] debug-file - session manager: send message to worker process.
+[2025-11-07T18:49:18.822] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2025-11-07T18:49:18.823] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2025-11-07T18:49:28.769] [DEBUG] debug-file - env: nodejsVersion=v18.20.1
+[2025-11-07T18:49:28.823] [DEBUG] debug-file - env: daemon=true
+[2025-11-07T18:49:28.770] [DEBUG] debug-file - env: hvigor-config.json5 content = {
+  hvigorVersion: '4.0.2',
+  dependencies: {},
+  execution: {
+    maxWorkerCount: 1,
+    daemon: true,
+    incremental: true,
+    cache: false,
+    parallel: false
+  },
+  logging: { level: 'info' },
+  debugging: { stacktrace: false },
+  nodeOptions: { maxOldSpaceSize: 4096 }
+}
+[2025-11-07T18:49:29.239] [DEBUG] debug-file - session manager: set active socket. socketId=V5S_MnhC3QWlzrOFAAAF
+[2025-11-07T18:49:29.244] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2025-11-07T18:49:29.247] [DEBUG] debug-file - Hvigor init with startParameters:{
+  hvigorfileTypeCheck: false,
+  parallelExecution: true,
+  incrementalExecution: true,
+  printStackTrace: false,
+  daemon: true,
+  analyze: 0,
+  logLevel: Level { level: 20000, levelStr: 'INFO', colour: 'green' },
+  optimizationStrategy: 'memory',
+  hotCompile: undefined,
+  hotReloadBuild: undefined
+}
+[2025-11-07T18:49:29.247] [DEBUG] debug-file - Since current hvigor version 6.20.0 differs from last hvigor version 
+      undefined, delete file-cache.json and task-cache.json.
+[2025-11-07T18:49:29.248] [DEBUG] debug-file - Cache service initialization finished in 1 ms 
+[2025-11-07T18:49:29.260] [DEBUG] debug-file - hvigorfile, resolving C:\Users\wangx\lightmeter\hvigorfile.ts
+[2025-11-07T18:49:29.264] [DEBUG] debug-file - hvigorfile, require result:  { default: { plugins: [] } }
+[2025-11-07T18:49:29.264] [DEBUG] debug-file - hvigorfile, binding system plugins null
+[2025-11-07T18:49:29.268] [DEBUG] debug-file - hvigor build process will be closed with an error.
+[2025-11-07T18:49:29.268] [ERROR] debug-file - [31m00303024 Configuration Error
+Error Message: The project structure and configuration need to be upgraded before use.
+
+* Try the following:
+  > Use the migration tool to update the project structure and configuration with Deveco Studio, or refer to the guide to manually update the project structure and configuration.
+[39m
+
+[31m* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+
+[2025-11-07T18:49:29.268] [DEBUG] debug-file - ERROR: stacktrace = AdaptorError: [31m00303024 Configuration Error
+Error Message: The project structure and configuration need to be upgraded before use.
+
+* Try the following:
+  > Use the migration tool to update the project structure and configuration with Deveco Studio, or refer to the guide to manually update the project structure and configuration.
+[39m
+    at OhosLogger.printErrorExit (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\log\hvigor-log.js:1:5069)
+    at ValidateUtil.modelVersionCheck (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\utils\validate\validate-util.js:1:3735)
+    at ProjectModelImpl.projectStatusCheck (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\model\project\core-project-model-impl.js:1:5720)
+    at new CoreProjectModelImpl (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\model\project\core-project-model-impl.js:1:2978)
+    at new ProjectModelImpl (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\model\project\project-model-impl.js:1:596)
+    at new AppPlugin (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\plugin\app-plugin.js:1:514)
+    at PluginFactory.getAppPlugin (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\plugin\factory\plugin-factory.js:1:2321)
+    at appTasks (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\index.js:1:593)
+    at bindSystemPlugins (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\internal\lifecycle\configuration.js:1:6210)
+    at evaluateNodeVigorFile (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\internal\lifecycle\configuration.js:1:9087)
+[2025-11-07T18:49:29.268] [ERROR] debug-file - AdaptorError: [31m00303024 Configuration Error
+Error Message: The project structure and configuration need to be upgraded before use.
+
+* Try the following:
+  > Use the migration tool to update the project structure and configuration with Deveco Studio, or refer to the guide to manually update the project structure and configuration.
+[39m
+    at OhosLogger.printErrorExit (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\log\hvigor-log.js:1:5069)
+    at ValidateUtil.modelVersionCheck (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\utils\validate\validate-util.js:1:3735)
+    at ProjectModelImpl.projectStatusCheck (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\model\project\core-project-model-impl.js:1:5720)
+    at new CoreProjectModelImpl (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\model\project\core-project-model-impl.js:1:2978)
+    at new ProjectModelImpl (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\model\project\project-model-impl.js:1:596)
+    at new AppPlugin (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\plugin\app-plugin.js:1:514)
+    at PluginFactory.getAppPlugin (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\plugin\factory\plugin-factory.js:1:2321)
+    at appTasks (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\index.js:1:593)
+    at bindSystemPlugins (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\internal\lifecycle\configuration.js:1:6210)
+    at evaluateNodeVigorFile (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\internal\lifecycle\configuration.js:1:9087)
+[2025-11-07T18:49:29.280] [ERROR] debug-file - BUILD FAILED in 35 ms 
+[2025-11-07T18:49:29.295] [DEBUG] debug-file - There's no busy workers and idle workers need cleanup.
+[2025-11-07T18:49:29.295] [DEBUG] debug-file - hvigor build process will be closed.
+[2025-11-07T18:49:29.299] [DEBUG] debug-file - session manager: send message to worker process.
+[2025-11-07T18:49:29.300] [DEBUG] debug-file - session manager: send message to worker process.
+[2025-11-07T18:49:29.300] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2025-11-07T18:49:29.300] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2025-11-07T18:50:10.783] [DEBUG] debug-file - env: nodejsVersion=v18.20.1
+[2025-11-07T18:50:10.828] [DEBUG] debug-file - env: daemon=true
+[2025-11-07T18:50:10.783] [DEBUG] debug-file - env: hvigor-config.json5 content = {
+  hvigorVersion: '4.0.2',
+  dependencies: {},
+  execution: {
+    maxWorkerCount: 1,
+    daemon: true,
+    incremental: true,
+    cache: false,
+    parallel: false
+  },
+  logging: { level: 'info' },
+  debugging: { stacktrace: false },
+  nodeOptions: { maxOldSpaceSize: 4096 }
+}
+[2025-11-07T18:50:11.227] [DEBUG] debug-file - session manager: set active socket. socketId=LzCJTFXLAJu9b12wAAAH
+[2025-11-07T18:50:11.240] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2025-11-07T18:50:11.243] [DEBUG] debug-file - Hvigor init with startParameters:{
+  hvigorfileTypeCheck: false,
+  parallelExecution: true,
+  incrementalExecution: true,
+  printStackTrace: false,
+  daemon: true,
+  analyze: 0,
+  logLevel: Level { level: 20000, levelStr: 'INFO', colour: 'green' },
+  optimizationStrategy: 'memory',
+  hotCompile: undefined,
+  hotReloadBuild: undefined
+}
+[2025-11-07T18:50:11.243] [DEBUG] debug-file - Since current hvigor version 6.20.0 differs from last hvigor version 
+      undefined, delete file-cache.json and task-cache.json.
+[2025-11-07T18:50:11.244] [DEBUG] debug-file - Cache service initialization finished in 1 ms 
+[2025-11-07T18:50:11.244] [DEBUG] debug-file - hvigorfile, resolving C:\Users\wangx\lightmeter\hvigorfile.ts
+[2025-11-07T18:50:11.247] [DEBUG] debug-file - hvigorfile, require result:  { default: { plugins: [] } }
+[2025-11-07T18:50:11.247] [DEBUG] debug-file - hvigorfile, binding system plugins null
+[2025-11-07T18:50:11.250] [DEBUG] debug-file - hvigor build process will be closed with an error.
+[2025-11-07T18:50:11.250] [ERROR] debug-file - [31m00303038 Configuration Error
+Error Message: Schema validate failed, at file: C:\Users\wangx\lightmeter\build-profile.json5
+
+* Try the following:
+  > Please check the following fields. 
+ {
+  instancePath: 'app',
+  keyword: 'enum',
+  params: {
+    allowedValues: [
+      'signingConfigs',
+      'products',
+      'buildModeSet',
+      'multiProjects',
+      'capabilities'
+    ]
+  },
+  message: 'must be equal to one of the allowed values',
+  location: 'C:/Users/wangx/lightmeter/build-profile.json5:2:11'
+} 
+{
+  instancePath: 'app',
+  keyword: 'propertyNames',
+  params: { propertyName: 'compileSdkVersion' },
+  message: 'property name must be valid',
+  location: 'C:/Users/wangx/lightmeter/build-profile.json5:2:11'
+} 
+{
+  instancePath: 'app',
+  keyword: 'enum',
+  params: {
+    allowedValues: [
+      'signingConfigs',
+      'products',
+      'buildModeSet',
+      'multiProjects',
+      'capabilities'
+    ]
+  },
+  message: 'must be equal to one of the allowed values',
+  location: 'C:/Users/wangx/lightmeter/build-profile.json5:2:11'
+} 
+{
+  instancePath: 'app',
+  keyword: 'propertyNames',
+  params: { propertyName: 'compatibleSdkVersion' },
+  message: 'property name must be valid',
+  location: 'C:/Users/wangx/lightmeter/build-profile.json5:2:11'
+} 
+{
+  instancePath: 'app.signingConfigs[0].material',
+  keyword: 'required',
+  params: { missingProperty: 'storeFile' },
+  message: "must have required property 'storeFile'",
+  location: 'C:/Users/wangx/lightmeter/build-profile.json5:7:22'
+} 
+{
+  instancePath: 'app.signingConfigs[0].material',
+  keyword: 'enum',
+  params: {
+    allowedValues: [
+      'storePassword',
+      'certpath',
+      'keyAlias',
+      'keyPassword',
+      'profile',
+      'signAlg',
+      'storeFile'
+    ]
+  },
+  message: 'must be equal to one of the allowed values',
+  location: 'C:/Users/wangx/lightmeter/build-profile.json5:7:22'
+} 
+{
+  instancePath: 'app.signingConfigs[0].material',
+  keyword: 'propertyNames',
+  params: { propertyName: 'verify' },
+  message: 'property name must be valid',
+  location: 'C:/Users/wangx/lightmeter/build-profile.json5:7:22'
+} 
+{
+  instancePath: 'app.signingConfigs[0].material',
+  keyword: 'enum',
+  params: {
+    allowedValues: [
+      'storePassword',
+      'certpath',
+      'keyAlias',
+      'keyPassword',
+      'profile',
+      'signAlg',
+      'storeFile'
+    ]
+  },
+  message: 'must be equal to one of the allowed values',
+  location: 'C:/Users/wangx/lightmeter/build-profile.json5:7:22'
+} 
+{
+  instancePath: 'app.signingConfigs[0].material',
+  keyword: 'propertyNames',
+  params: { propertyName: 'compatibleVersion' },
+  message: 'property name must be valid',
+  location: 'C:/Users/wangx/lightmeter/build-profile.json5:7:22'
+} 
+
+[39m
+
+[31m* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+
+[2025-11-07T18:50:11.251] [DEBUG] debug-file - ERROR: stacktrace = AdaptorError: [31m00303038 Configuration Error
+Error Message: Schema validate failed, at file: C:\Users\wangx\lightmeter\build-profile.json5
+
+* Try the following:
+  > Please check the following fields. 
+ {
+  instancePath: 'app',
+  keyword: 'enum',
+  params: {
+    allowedValues: [
+      'signingConfigs',
+      'products',
+      'buildModeSet',
+      'multiProjects',
+      'capabilities'
+    ]
+  },
+  message: 'must be equal to one of the allowed values',
+  location: 'C:/Users/wangx/lightmeter/build-profile.json5:2:11'
+} 
+{
+  instancePath: 'app',
+  keyword: 'propertyNames',
+  params: { propertyName: 'compileSdkVersion' },
+  message: 'property name must be valid',
+  location: 'C:/Users/wangx/lightmeter/build-profile.json5:2:11'
+} 
+{
+  instancePath: 'app',
+  keyword: 'enum',
+  params: {
+    allowedValues: [
+      'signingConfigs',
+      'products',
+      'buildModeSet',
+      'multiProjects',
+      'capabilities'
+    ]
+  },
+  message: 'must be equal to one of the allowed values',
+  location: 'C:/Users/wangx/lightmeter/build-profile.json5:2:11'
+} 
+{
+  instancePath: 'app',
+  keyword: 'propertyNames',
+  params: { propertyName: 'compatibleSdkVersion' },
+  message: 'property name must be valid',
+  location: 'C:/Users/wangx/lightmeter/build-profile.json5:2:11'
+} 
+{
+  instancePath: 'app.signingConfigs[0].material',
+  keyword: 'required',
+  params: { missingProperty: 'storeFile' },
+  message: "must have required property 'storeFile'",
+  location: 'C:/Users/wangx/lightmeter/build-profile.json5:7:22'
+} 
+{
+  instancePath: 'app.signingConfigs[0].material',
+  keyword: 'enum',
+  params: {
+    allowedValues: [
+      'storePassword',
+      'certpath',
+      'keyAlias',
+      'keyPassword',
+      'profile',
+      'signAlg',
+      'storeFile'
+    ]
+  },
+  message: 'must be equal to one of the allowed values',
+  location: 'C:/Users/wangx/lightmeter/build-profile.json5:7:22'
+} 
+{
+  instancePath: 'app.signingConfigs[0].material',
+  keyword: 'propertyNames',
+  params: { propertyName: 'verify' },
+  message: 'property name must be valid',
+  location: 'C:/Users/wangx/lightmeter/build-profile.json5:7:22'
+} 
+{
+  instancePath: 'app.signingConfigs[0].material',
+  keyword: 'enum',
+  params: {
+    allowedValues: [
+      'storePassword',
+      'certpath',
+      'keyAlias',
+      'keyPassword',
+      'profile',
+      'signAlg',
+      'storeFile'
+    ]
+  },
+  message: 'must be equal to one of the allowed values',
+  location: 'C:/Users/wangx/lightmeter/build-profile.json5:7:22'
+} 
+{
+  instancePath: 'app.signingConfigs[0].material',
+  keyword: 'propertyNames',
+  params: { propertyName: 'compatibleVersion' },
+  message: 'property name must be valid',
+  location: 'C:/Users/wangx/lightmeter/build-profile.json5:7:22'
+} 
+
+[39m
+    at OhosLogger.printErrorExit (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\log\hvigor-log.js:1:5069)
+    at ValidateUtil.doSchemaCheck (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\utils\validate\validate-util.js:1:8150)
+    at ValidateUtil.submitSchemaCheckWork (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\utils\validate\validate-util.js:1:7001)
+    at ProjectModelImpl.projectBuildProfileCheck (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\model\project\core-project-model-impl.js:1:8944)
+    at new CoreProjectModelImpl (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\model\project\core-project-model-impl.js:1:2762)
+    at new ProjectModelImpl (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\model\project\project-model-impl.js:1:596)
+    at new AppPlugin (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\plugin\app-plugin.js:1:514)
+    at PluginFactory.getAppPlugin (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\plugin\factory\plugin-factory.js:1:2321)
+    at appTasks (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\index.js:1:593)
+    at bindSystemPlugins (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\internal\lifecycle\configuration.js:1:6210)
+[2025-11-07T18:50:11.251] [ERROR] debug-file - AdaptorError: [31m00303038 Configuration Error
+Error Message: Schema validate failed, at file: C:\Users\wangx\lightmeter\build-profile.json5
+
+* Try the following:
+  > Please check the following fields. 
+ {
+  instancePath: 'app',
+  keyword: 'enum',
+  params: {
+    allowedValues: [
+      'signingConfigs',
+      'products',
+      'buildModeSet',
+      'multiProjects',
+      'capabilities'
+    ]
+  },
+  message: 'must be equal to one of the allowed values',
+  location: 'C:/Users/wangx/lightmeter/build-profile.json5:2:11'
+} 
+{
+  instancePath: 'app',
+  keyword: 'propertyNames',
+  params: { propertyName: 'compileSdkVersion' },
+  message: 'property name must be valid',
+  location: 'C:/Users/wangx/lightmeter/build-profile.json5:2:11'
+} 
+{
+  instancePath: 'app',
+  keyword: 'enum',
+  params: {
+    allowedValues: [
+      'signingConfigs',
+      'products',
+      'buildModeSet',
+      'multiProjects',
+      'capabilities'
+    ]
+  },
+  message: 'must be equal to one of the allowed values',
+  location: 'C:/Users/wangx/lightmeter/build-profile.json5:2:11'
+} 
+{
+  instancePath: 'app',
+  keyword: 'propertyNames',
+  params: { propertyName: 'compatibleSdkVersion' },
+  message: 'property name must be valid',
+  location: 'C:/Users/wangx/lightmeter/build-profile.json5:2:11'
+} 
+{
+  instancePath: 'app.signingConfigs[0].material',
+  keyword: 'required',
+  params: { missingProperty: 'storeFile' },
+  message: "must have required property 'storeFile'",
+  location: 'C:/Users/wangx/lightmeter/build-profile.json5:7:22'
+} 
+{
+  instancePath: 'app.signingConfigs[0].material',
+  keyword: 'enum',
+  params: {
+    allowedValues: [
+      'storePassword',
+      'certpath',
+      'keyAlias',
+      'keyPassword',
+      'profile',
+      'signAlg',
+      'storeFile'
+    ]
+  },
+  message: 'must be equal to one of the allowed values',
+  location: 'C:/Users/wangx/lightmeter/build-profile.json5:7:22'
+} 
+{
+  instancePath: 'app.signingConfigs[0].material',
+  keyword: 'propertyNames',
+  params: { propertyName: 'verify' },
+  message: 'property name must be valid',
+  location: 'C:/Users/wangx/lightmeter/build-profile.json5:7:22'
+} 
+{
+  instancePath: 'app.signingConfigs[0].material',
+  keyword: 'enum',
+  params: {
+    allowedValues: [
+      'storePassword',
+      'certpath',
+      'keyAlias',
+      'keyPassword',
+      'profile',
+      'signAlg',
+      'storeFile'
+    ]
+  },
+  message: 'must be equal to one of the allowed values',
+  location: 'C:/Users/wangx/lightmeter/build-profile.json5:7:22'
+} 
+{
+  instancePath: 'app.signingConfigs[0].material',
+  keyword: 'propertyNames',
+  params: { propertyName: 'compatibleVersion' },
+  message: 'property name must be valid',
+  location: 'C:/Users/wangx/lightmeter/build-profile.json5:7:22'
+} 
+
+[39m
+    at OhosLogger.printErrorExit (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\log\hvigor-log.js:1:5069)
+    at ValidateUtil.doSchemaCheck (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\utils\validate\validate-util.js:1:8150)
+    at ValidateUtil.submitSchemaCheckWork (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\utils\validate\validate-util.js:1:7001)
+    at ProjectModelImpl.projectBuildProfileCheck (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\model\project\core-project-model-impl.js:1:8944)
+    at new CoreProjectModelImpl (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\model\project\core-project-model-impl.js:1:2762)
+    at new ProjectModelImpl (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\model\project\project-model-impl.js:1:596)
+    at new AppPlugin (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\plugin\app-plugin.js:1:514)
+    at PluginFactory.getAppPlugin (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\plugin\factory\plugin-factory.js:1:2321)
+    at appTasks (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\index.js:1:593)
+    at bindSystemPlugins (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\internal\lifecycle\configuration.js:1:6210)
+[2025-11-07T18:50:11.261] [ERROR] debug-file - BUILD FAILED in 20 ms 
+[2025-11-07T18:50:11.284] [DEBUG] debug-file - There's no busy workers and idle workers need cleanup.
+[2025-11-07T18:50:11.285] [DEBUG] debug-file - hvigor build process will be closed.
+[2025-11-07T18:50:11.289] [DEBUG] debug-file - session manager: send message to worker process.
+[2025-11-07T18:50:11.290] [DEBUG] debug-file - session manager: send message to worker process.
+[2025-11-07T18:50:11.289] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2025-11-07T18:50:11.290] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2025-11-07T18:50:40.739] [DEBUG] debug-file - env: daemon=true
+[2025-11-07T18:50:40.691] [DEBUG] debug-file - env: nodejsVersion=v18.20.1
+[2025-11-07T18:50:40.692] [DEBUG] debug-file - env: hvigor-config.json5 content = {
+  hvigorVersion: '4.0.2',
+  dependencies: {},
+  execution: {
+    maxWorkerCount: 1,
+    daemon: true,
+    incremental: true,
+    cache: false,
+    parallel: false
+  },
+  logging: { level: 'info' },
+  debugging: { stacktrace: false },
+  nodeOptions: { maxOldSpaceSize: 4096 }
+}
+[2025-11-07T18:50:41.136] [DEBUG] debug-file - session manager: set active socket. socketId=duSVOMvme8KVwFCqAAAJ
+[2025-11-07T18:50:41.140] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2025-11-07T18:50:41.143] [DEBUG] debug-file - Hvigor init with startParameters:{
+  hvigorfileTypeCheck: false,
+  parallelExecution: true,
+  incrementalExecution: true,
+  printStackTrace: false,
+  daemon: true,
+  analyze: 0,
+  logLevel: Level { level: 20000, levelStr: 'INFO', colour: 'green' },
+  optimizationStrategy: 'memory',
+  hotCompile: undefined,
+  hotReloadBuild: undefined
+}
+[2025-11-07T18:50:41.143] [DEBUG] debug-file - Since current hvigor version 6.20.0 differs from last hvigor version 
+      undefined, delete file-cache.json and task-cache.json.
+[2025-11-07T18:50:41.143] [DEBUG] debug-file - Cache service initialization finished in 1 ms 
+[2025-11-07T18:50:41.144] [DEBUG] debug-file - hvigorfile, resolving C:\Users\wangx\lightmeter\hvigorfile.ts
+[2025-11-07T18:50:41.147] [DEBUG] debug-file - hvigorfile, require result:  { default: { plugins: [] } }
+[2025-11-07T18:50:41.147] [DEBUG] debug-file - hvigorfile, binding system plugins null
+[2025-11-07T18:50:41.149] [DEBUG] debug-file - hvigor build process will be closed with an error.
+[2025-11-07T18:50:41.149] [ERROR] debug-file - [31m00303024 Configuration Error
+Error Message: The project structure and configuration need to be upgraded before use.
+
+* Try the following:
+  > Use the migration tool to update the project structure and configuration with Deveco Studio, or refer to the guide to manually update the project structure and configuration.
+[39m
+
+[31m* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+
+[2025-11-07T18:50:41.149] [DEBUG] debug-file - ERROR: stacktrace = AdaptorError: [31m00303024 Configuration Error
+Error Message: The project structure and configuration need to be upgraded before use.
+
+* Try the following:
+  > Use the migration tool to update the project structure and configuration with Deveco Studio, or refer to the guide to manually update the project structure and configuration.
+[39m
+    at OhosLogger.printErrorExit (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\log\hvigor-log.js:1:5069)
+    at ValidateUtil.modelVersionCheck (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\utils\validate\validate-util.js:1:3735)
+    at ProjectModelImpl.projectStatusCheck (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\model\project\core-project-model-impl.js:1:5720)
+    at new CoreProjectModelImpl (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\model\project\core-project-model-impl.js:1:2978)
+    at new ProjectModelImpl (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\model\project\project-model-impl.js:1:596)
+    at new AppPlugin (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\plugin\app-plugin.js:1:514)
+    at PluginFactory.getAppPlugin (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\plugin\factory\plugin-factory.js:1:2321)
+    at appTasks (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\index.js:1:593)
+    at bindSystemPlugins (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\internal\lifecycle\configuration.js:1:6210)
+    at evaluateNodeVigorFile (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\internal\lifecycle\configuration.js:1:9087)
+[2025-11-07T18:50:41.149] [ERROR] debug-file - AdaptorError: [31m00303024 Configuration Error
+Error Message: The project structure and configuration need to be upgraded before use.
+
+* Try the following:
+  > Use the migration tool to update the project structure and configuration with Deveco Studio, or refer to the guide to manually update the project structure and configuration.
+[39m
+    at OhosLogger.printErrorExit (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\log\hvigor-log.js:1:5069)
+    at ValidateUtil.modelVersionCheck (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\utils\validate\validate-util.js:1:3735)
+    at ProjectModelImpl.projectStatusCheck (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\model\project\core-project-model-impl.js:1:5720)
+    at new CoreProjectModelImpl (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\model\project\core-project-model-impl.js:1:2978)
+    at new ProjectModelImpl (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\model\project\project-model-impl.js:1:596)
+    at new AppPlugin (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\plugin\app-plugin.js:1:514)
+    at PluginFactory.getAppPlugin (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\plugin\factory\plugin-factory.js:1:2321)
+    at appTasks (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\index.js:1:593)
+    at bindSystemPlugins (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\internal\lifecycle\configuration.js:1:6210)
+    at evaluateNodeVigorFile (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\internal\lifecycle\configuration.js:1:9087)
+[2025-11-07T18:50:41.162] [ERROR] debug-file - BUILD FAILED in 20 ms 
+[2025-11-07T18:50:41.177] [DEBUG] debug-file - There's no busy workers and idle workers need cleanup.
+[2025-11-07T18:50:41.178] [DEBUG] debug-file - hvigor build process will be closed.
+[2025-11-07T18:50:41.184] [DEBUG] debug-file - session manager: send message to worker process.
+[2025-11-07T18:50:41.185] [DEBUG] debug-file - session manager: send message to worker process.
+[2025-11-07T18:50:41.184] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2025-11-07T18:50:41.185] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2025-11-07T18:50:53.577] [DEBUG] debug-file - env: nodejsVersion=v18.20.1
+[2025-11-07T18:50:53.625] [DEBUG] debug-file - env: daemon=true
+[2025-11-07T18:50:53.578] [DEBUG] debug-file - env: hvigor-config.json5 content = {
+  hvigorVersion: '4.0.2',
+  dependencies: {},
+  execution: {
+    maxWorkerCount: 1,
+    daemon: true,
+    incremental: true,
+    cache: false,
+    parallel: false
+  },
+  logging: { level: 'info' },
+  debugging: { stacktrace: false },
+  nodeOptions: { maxOldSpaceSize: 4096 }
+}
+[2025-11-07T18:50:54.030] [DEBUG] debug-file - session manager: set active socket. socketId=CjfUdO6sqU_r8D0QAAAL
+[2025-11-07T18:50:54.033] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2025-11-07T18:50:54.035] [DEBUG] debug-file - Hvigor init with startParameters:{
+  hvigorfileTypeCheck: false,
+  parallelExecution: false,
+  incrementalExecution: true,
+  printStackTrace: false,
+  daemon: true,
+  analyze: 0,
+  logLevel: Level { level: 10000, levelStr: 'DEBUG', colour: 'cyan' },
+  optimizationStrategy: 'memory',
+  hotCompile: undefined,
+  hotReloadBuild: undefined
+}
+[2025-11-07T18:50:54.035] [DEBUG] debug-file - Since current hvigor version 6.20.0 differs from last hvigor version 
+      undefined, delete file-cache.json and task-cache.json.
+[2025-11-07T18:50:54.036] [DEBUG] debug-file - Cache service initialization finished in 1 ms 
+[2025-11-07T18:50:54.036] [DEBUG] debug-file - hvigorfile, resolving C:\Users\wangx\lightmeter\hvigorfile.ts
+[2025-11-07T18:50:54.039] [DEBUG] debug-file - hvigorfile, require result:  { default: { plugins: [] } }
+[2025-11-07T18:50:54.039] [DEBUG] debug-file - hvigorfile, binding system plugins null
+[2025-11-07T18:50:54.041] [DEBUG] debug-file - hvigor build process will be closed with an error.
+[2025-11-07T18:50:54.041] [ERROR] debug-file - [31m00303024 Configuration Error
+Error Message: The project structure and configuration need to be upgraded before use.
+
+* Try the following:
+  > Use the migration tool to update the project structure and configuration with Deveco Studio, or refer to the guide to manually update the project structure and configuration.
+[39m
+
+[31m* Try:
+> Run with --stacktrace option to get the stack trace.
+
+[2025-11-07T18:50:54.041] [DEBUG] debug-file - ERROR: stacktrace = AdaptorError: [31m00303024 Configuration Error
+Error Message: The project structure and configuration need to be upgraded before use.
+
+* Try the following:
+  > Use the migration tool to update the project structure and configuration with Deveco Studio, or refer to the guide to manually update the project structure and configuration.
+[39m
+    at OhosLogger.printErrorExit (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\log\hvigor-log.js:1:5069)
+    at ValidateUtil.modelVersionCheck (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\utils\validate\validate-util.js:1:3735)
+    at ProjectModelImpl.projectStatusCheck (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\model\project\core-project-model-impl.js:1:5720)
+    at new CoreProjectModelImpl (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\model\project\core-project-model-impl.js:1:2978)
+    at new ProjectModelImpl (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\model\project\project-model-impl.js:1:596)
+    at new AppPlugin (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\plugin\app-plugin.js:1:514)
+    at PluginFactory.getAppPlugin (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\plugin\factory\plugin-factory.js:1:2321)
+    at appTasks (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\index.js:1:593)
+    at bindSystemPlugins (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\internal\lifecycle\configuration.js:1:6210)
+    at evaluateNodeVigorFile (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\internal\lifecycle\configuration.js:1:9087)
+[2025-11-07T18:50:54.041] [ERROR] debug-file - AdaptorError: [31m00303024 Configuration Error
+Error Message: The project structure and configuration need to be upgraded before use.
+
+* Try the following:
+  > Use the migration tool to update the project structure and configuration with Deveco Studio, or refer to the guide to manually update the project structure and configuration.
+[39m
+    at OhosLogger.printErrorExit (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\log\hvigor-log.js:1:5069)
+    at ValidateUtil.modelVersionCheck (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\utils\validate\validate-util.js:1:3735)
+    at ProjectModelImpl.projectStatusCheck (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\model\project\core-project-model-impl.js:1:5720)
+    at new CoreProjectModelImpl (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\model\project\core-project-model-impl.js:1:2978)
+    at new ProjectModelImpl (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\model\project\project-model-impl.js:1:596)
+    at new AppPlugin (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\plugin\app-plugin.js:1:514)
+    at PluginFactory.getAppPlugin (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\plugin\factory\plugin-factory.js:1:2321)
+    at appTasks (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\index.js:1:593)
+    at bindSystemPlugins (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\internal\lifecycle\configuration.js:1:6210)
+    at evaluateNodeVigorFile (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\internal\lifecycle\configuration.js:1:9087)
+[2025-11-07T18:50:54.054] [ERROR] debug-file - BUILD FAILED in 21 ms 
+[2025-11-07T18:50:54.070] [DEBUG] debug-file - There's no busy workers and idle workers need cleanup.
+[2025-11-07T18:50:54.070] [DEBUG] debug-file - hvigor build process will be closed.
+[2025-11-07T18:50:54.077] [DEBUG] debug-file - session manager: send message to worker process.
+[2025-11-07T18:50:54.078] [DEBUG] debug-file - session manager: send message to worker process.
+[2025-11-07T18:50:54.077] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2025-11-07T18:50:54.077] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2025-11-07T18:51:25.028] [DEBUG] debug-file - env: nodejsVersion=v18.20.1
+[2025-11-07T18:51:25.079] [DEBUG] debug-file - env: daemon=true
+[2025-11-07T18:51:25.029] [DEBUG] debug-file - env: hvigor-config.json5 content = {
+  hvigorVersion: '6.20.0',
+  dependencies: {},
+  execution: {
+    maxWorkerCount: 1,
+    daemon: true,
+    incremental: true,
+    cache: false,
+    parallel: false
+  },
+  logging: { level: 'info' },
+  debugging: { stacktrace: false },
+  nodeOptions: { maxOldSpaceSize: 4096 }
+}
+[2025-11-07T18:51:25.504] [DEBUG] debug-file - session manager: set active socket. socketId=asHGbzNxNpPTQtWsAAAN
+[2025-11-07T18:51:25.511] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2025-11-07T18:51:25.515] [DEBUG] debug-file - Hvigor init with startParameters:{
+  hvigorfileTypeCheck: false,
+  parallelExecution: false,
+  incrementalExecution: true,
+  printStackTrace: false,
+  daemon: true,
+  analyze: 0,
+  logLevel: Level { level: 20000, levelStr: 'INFO', colour: 'green' },
+  optimizationStrategy: 'memory',
+  hotCompile: undefined,
+  hotReloadBuild: undefined
+}
+[2025-11-07T18:51:25.515] [DEBUG] debug-file - Since current hvigor version 6.20.0 differs from last hvigor version 
+      undefined, delete file-cache.json and task-cache.json.
+[2025-11-07T18:51:25.516] [DEBUG] debug-file - Cache service initialization finished in 2 ms 
+[2025-11-07T18:51:25.518] [DEBUG] debug-file - hvigorfile, resolving C:\Users\wangx\lightmeter\hvigorfile.ts
+[2025-11-07T18:51:25.522] [DEBUG] debug-file - hvigorfile, require result:  { default: { plugins: [] } }
+[2025-11-07T18:51:25.522] [DEBUG] debug-file - hvigorfile, binding system plugins null
+[2025-11-07T18:51:25.527] [DEBUG] debug-file - hvigor build process will be closed with an error.
+[2025-11-07T18:51:25.527] [ERROR] debug-file - [31m00303024 Configuration Error
+Error Message: The project structure and configuration need to be upgraded before use.
+
+* Try the following:
+  > Use the migration tool to update the project structure and configuration with Deveco Studio, or refer to the guide to manually update the project structure and configuration.
+[39m
+
+[31m* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+
+[2025-11-07T18:51:25.527] [DEBUG] debug-file - ERROR: stacktrace = AdaptorError: [31m00303024 Configuration Error
+Error Message: The project structure and configuration need to be upgraded before use.
+
+* Try the following:
+  > Use the migration tool to update the project structure and configuration with Deveco Studio, or refer to the guide to manually update the project structure and configuration.
+[39m
+    at OhosLogger.printErrorExit (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\log\hvigor-log.js:1:5069)
+    at ValidateUtil.modelVersionCheck (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\utils\validate\validate-util.js:1:3735)
+    at ProjectModelImpl.projectStatusCheck (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\model\project\core-project-model-impl.js:1:5720)
+    at new CoreProjectModelImpl (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\model\project\core-project-model-impl.js:1:2978)
+    at new ProjectModelImpl (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\model\project\project-model-impl.js:1:596)
+    at new AppPlugin (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\plugin\app-plugin.js:1:514)
+    at PluginFactory.getAppPlugin (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\plugin\factory\plugin-factory.js:1:2321)
+    at appTasks (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\index.js:1:593)
+    at bindSystemPlugins (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\internal\lifecycle\configuration.js:1:6210)
+    at evaluateNodeVigorFile (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\internal\lifecycle\configuration.js:1:9087)
+[2025-11-07T18:51:25.527] [ERROR] debug-file - AdaptorError: [31m00303024 Configuration Error
+Error Message: The project structure and configuration need to be upgraded before use.
+
+* Try the following:
+  > Use the migration tool to update the project structure and configuration with Deveco Studio, or refer to the guide to manually update the project structure and configuration.
+[39m
+    at OhosLogger.printErrorExit (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\log\hvigor-log.js:1:5069)
+    at ValidateUtil.modelVersionCheck (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\utils\validate\validate-util.js:1:3735)
+    at ProjectModelImpl.projectStatusCheck (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\model\project\core-project-model-impl.js:1:5720)
+    at new CoreProjectModelImpl (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\model\project\core-project-model-impl.js:1:2978)
+    at new ProjectModelImpl (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\model\project\project-model-impl.js:1:596)
+    at new AppPlugin (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\plugin\app-plugin.js:1:514)
+    at PluginFactory.getAppPlugin (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\plugin\factory\plugin-factory.js:1:2321)
+    at appTasks (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\index.js:1:593)
+    at bindSystemPlugins (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\internal\lifecycle\configuration.js:1:6210)
+    at evaluateNodeVigorFile (D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\internal\lifecycle\configuration.js:1:9087)
+[2025-11-07T18:51:25.550] [ERROR] debug-file - BUILD FAILED in 38 ms 
+[2025-11-07T18:51:25.578] [DEBUG] debug-file - There's no busy workers and idle workers need cleanup.
+[2025-11-07T18:51:25.578] [DEBUG] debug-file - hvigor build process will be closed.
+[2025-11-07T18:51:25.586] [DEBUG] debug-file - session manager: send message to worker process.
+[2025-11-07T18:51:25.587] [DEBUG] debug-file - session manager: send message to worker process.
+[2025-11-07T18:51:25.586] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2025-11-07T18:51:25.587] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.

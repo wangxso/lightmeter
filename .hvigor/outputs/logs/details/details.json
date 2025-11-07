@@ -1,0 +1,34 @@
+{
+  "HVIGOR": {
+    "IS_INCREMENTAL": true,
+    "IS_DAEMON": true,
+    "IS_PARALLEL": false,
+    "IS_HVIGORFILE_TYPE_CHECK": false,
+    "TASK_TIME": {},
+    "APIS": [
+      "getHvigorConfig",
+      "getRootNodeDescriptor",
+      "getChildNode",
+      "getNodeByName",
+      "getAllNodes",
+      "getRootNode",
+      "getNodeName",
+      "getNodePath",
+      "subNodes",
+      "getExtraOption"
+    ],
+    "CONFIG_PROPERTIES": {},
+    "TOTAL_TIME": 37161400,
+    "BUILD_ID": "202511071851255120",
+    "ERROR_MESSAGE": [
+      {
+        "CODE": "00303024",
+        "MESSAGE": "The project structure and configuration need to be upgraded before use.",
+        "SOLUTIONS": [
+          "Use the migration tool to update the project structure and configuration with Deveco Studio, or refer to the guide to manually update the project structure and configuration."
+        ],
+        "TIMESTAMP": "1762512685524"
+      }
+    ]
+  }
+}

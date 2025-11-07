@@ -1,0 +1,20 @@
+{
+  "hvigorVersion": "6.20.0",
+  "dependencies": {},
+  "execution": {
+    "maxWorkerCount": 1,
+    "daemon": true,
+    "incremental": true,
+    "cache": false,
+    "parallel": false
+  },
+  "logging": {
+    "level": "info"
+  },
+  "debugging": {
+    "stacktrace": false
+  },
+  "nodeOptions": {
+    "maxOldSpaceSize": 4096
+  }
+}

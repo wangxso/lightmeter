@@ -1,0 +1,12 @@
+{
+  "app": {
+    "bundleName": "com.lightmeter.app",
+    "vendor": "lightmeter",
+    "versionCode": 1000000,
+    "versionName": "1.0.0",
+    "icon": "$media:app_icon",
+    "label": "$string:app_name",
+    "targetAPIVersion": 12,
+    "compatibleAPIVersion": 12
+  }
+}

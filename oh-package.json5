@@ -1,0 +1,10 @@
+{
+  "name": "lightmeter",
+  "version": "1.0.0",
+  "description": "HarmonyOS测光表应用",
+  "main": "",
+  "author": "",
+  "license": "",
+  "dependencies": {},
+  "devDependencies": {}
+}
